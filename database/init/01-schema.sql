@@ -5,3 +5,4 @@ CREATE TABLE couriers(
 	vehicule ENUM('motor' , 'car') NOT NULL,
 	description TEXT
 );
+

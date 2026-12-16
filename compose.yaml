@@ -13,4 +13,6 @@ services:
 
 volumes:
   delivery_mysql_data:
+    external: true
+    name: delivery-service_delivery_mysql_data
 
