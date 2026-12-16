@@ -1,0 +1,16 @@
+services:
+  db:
+    image: mysql:8.4
+    container_name: delivery-mysql
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${MYSQL_PORT}:3306"
+    volumes:
+      - delivery_mysql_data:/var/lib/mysql
+      - ./database/init:/docker-entrypoint-initdb.d:ro,z
+
+volumes:
+  delivery_mysql_data:
+
